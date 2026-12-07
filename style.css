@@ -1,0 +1,109 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+body {
+   font-family: Arial, sans-serif;
+   background-color: #f1f5f9;
+   color: #333;
+   line-height: 1.6;
+}
+header {
+   background-color: #172d50;
+   color: white;
+   text-align: center;
+   padding: 30px 15px;
+}
+header h1 {
+   font-size: 32px;
+   margin-bottom: 5px;
+}
+.container {
+   max-width: 650px;
+   background-color: white;
+   margin: 35px auto;
+   padding: 30px;
+   border-radius: 12px;
+   box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+h2 {
+   color: #172d50;
+   margin-bottom: 10px;
+}
+h3 {
+   color: #2563eb;
+   margin-top: 25px;
+   margin-bottom: 12px;
+}
+label {
+   display: block;
+   font-weight: bold;
+   margin-top: 15px;
+}
+input, select, textarea {
+   width: 100%;
+   padding: 11px;
+   margin-top: 6px;
+   border: 1px solid #ccc;
+   border-radius: 6px;
+   font-size: 14px;
+}
+input:focus, select:focus, textarea:focus {
+   outline: none;
+   border-color: #2563eb;
+}
+.agreement {
+   display: flex;
+   align-items: center;
+   gap: 10px;
+   margin: 20px 0;
+}
+.agreement input {
+   width: auto;
+}
+.agreement label {
+   margin: 0;
+   font-weight: normal;
+}
+button {
+   width: 100%;
+   padding: 13px;
+   background-color: #2563eb;
+   color: white;
+   border: none;
+   border-radius: 7px;
+   font-size: 16px;
+   font-weight: bold;
+   cursor: pointer;
+   margin-top: 15px;
+}
+button:hover {
+   background-color: #1d4ed8;
+}
+.confirmation {
+   background-color: #f0fdf4;
+   border: 1px solid #86efac;
+   padding: 20px;
+   border-radius: 10px;
+   margin-top: 20px;
+}
+.confirmation h2 {
+   color: #15803d;
+}
+.confirmation p {
+   margin: 10px 0;
+   overflow-wrap: anywhere;
+}
+footer {
+   text-align: center;
+   padding: 20px;
+   color: #666;
+   font-size: 14px;
+}
+@media (max-width: 700px) {
+   .container {
+       margin: 20px 12px;
+       padding: 20px;
+   }
+}
